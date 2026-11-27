@@ -1,3 +1,5 @@
+<img src="assets/header.svg" width="100%" alt="Ojas Jog: I pick a real problem and build the fix, end to end. Open to software engineering internships.">
+
 ## Hi, I'm Ojas
 
 Most of my projects start the same way: something is slow, broken or just annoying, and I can't let it go until I've built the fix.
@@ -8,15 +10,21 @@ I'm a second-year CS student at VIT Vellore, I just wrapped up an internship at 
 
 ### 🔴 "Why is registration a war every semester?"
 
+<img src="assets/seatsure.svg" width="100%" alt="SeatSure: seats filling up in real time">
+
 30,000+ VIT students go through FFCS for the same seats. So a friend and I rebuilt it as **[SeatSure](https://github.com/ojasjog/SeatSure)**: clash-free timetables, live seat counts, a turn-based registration round, Add & Drop queues, and course reviews only from people who actually took the course. I built the database and co-designed its schema.
 
 → **[Try it live](https://seatsure.vercel.app)**
 
 ### 🔵 "Where in this video did they say that?"
 
+<img src="assets/nemotron.svg" width="100%" alt="Nemotron: a question, an answer with a timestamp, and the player jumping to it">
+
 Scrubbing through an hour of footage for one sentence is miserable. **[Nemotron](https://github.com/ojasjog/nemotron)** cuts a video at its scene changes, captions every clip, and lets you ask it questions. The answers cite the exact moment, and clicking a citation jumps the player straight there.
 
 ### 🟢 "We need photos of leopards. We have none."
+
+<img src="assets/animal-detector.svg" width="100%" alt="Animal Detector: a grid of synthetic images with detection boxes for fox, leopard and sheep">
 
 So I made 3,000 of them. **[Animal Detector](https://github.com/ojasjog/animal-detector)** generates photorealistic foxes, leopards and sheep with Stable Diffusion, cuts them out with RemBG, then trains YOLOv8s on animals that never existed and scores it against real labelled data.
 
