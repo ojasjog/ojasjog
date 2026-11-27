@@ -1,32 +1,44 @@
 ## Hi, I'm Ojas
 
-I pick a real problem and build the fix, end to end.
+Most of my projects start the same way: something is slow, broken or just annoying, and I can't let it go until I've built the fix.
 
-Second-year Computer Science student at VIT Vellore. Open to software engineering internships: **ojasmjog@gmail.com** · [LinkedIn](https://www.linkedin.com/in/ojasjog/)
+I'm a second-year CS student at VIT Vellore, I just wrapped up an internship at Daten & Wissen, and I'm looking for my next software engineering internship.
 
 ---
 
-### Problem → fix
+### 🔴 "Why is registration a war every semester?"
 
-| | Problem | Fix |
-|---|---|---|
-| 🔴 **[SeatSure](https://github.com/ojasjog/SeatSure)** · [live demo](https://seatsure.vercel.app) | 30,000+ VIT students fighting one course registration rush | Clash-free timetables, live seat counts, a turn-based registration round, Add & Drop queues and verified course reviews. JavaScript, team of 2; I built the database and co-designed its schema. |
-| 🔵 **[Nemotron](https://github.com/ojasjog/nemotron)** | Finding one moment inside a long video | Ask the video a question and get an answer that cites the exact moment; click the citation and the player jumps there. Scene-cut splitting, Nemotron VL captions, FAISS search. Built at Daten & Wissen. |
-| 🟢 **[Animal Detector](https://github.com/ojasjog/animal-detector)** | No photos of the animals to train a detector on | 3,000 photorealistic synthetic images (Stable Diffusion + RemBG), YOLOv8s trained on them, scored on mAP, precision and recall. Built at Daten & Wissen. |
+30,000+ VIT students go through FFCS for the same seats. So a friend and I rebuilt it as **[SeatSure](https://github.com/ojasjog/SeatSure)**: clash-free timetables, live seat counts, a turn-based registration round, Add & Drop queues, and course reviews only from people who actually took the course. I built the database and co-designed its schema.
 
-### More work
+→ **[Try it live](https://seatsure.vercel.app)**
 
-- **[Communique](https://github.com/ojasjog/communique_)**: live translation across 10+ languages at once. Finalist, top 5 of 150+ teams at DevJams 2025.
-- **[CipherChat](https://github.com/ojasjog/cipherchat_project)**: peer-to-peer encrypted messaging on the blockchain, pitched solo at a DoraHacks competition.
-- **[Everyday](https://github.com/ojasjog/everyday)**: a quiet social feed with no likes, followers or numbers. [Live](https://everyday-eta.vercel.app)
-- **[Surv-Guard](https://github.com/ojasjog/surv-guard)**: a self-hosted surveillance watchlist that verifies alerts and answers questions about footage.
-- **[Watchdawg](https://github.com/ojasjog/watchdawg)**: watches a Windows machine for port scans and explains every alert in plain words.
-- Side projects: [TokenFlow](https://github.com/ojasjog/tokenflow) (an interpreter and compiler from scratch), [Embedded Agri](https://github.com/ojasjog/embedded_agri) (smart irrigation on a microcontroller).
+### 🔵 "Where in this video did they say that?"
 
-### Tools I use
+Scrubbing through an hour of footage for one sentence is miserable. **[Nemotron](https://github.com/ojasjog/nemotron)** cuts a video at its scene changes, captions every clip, and lets you ask it questions. The answers cite the exact moment, and clicking a citation jumps the player straight there.
 
-Python · Java · JavaScript · C++ · C · Flask · Socket.IO · YOLOv8 · FAISS · Git
+### 🟢 "We need photos of leopards. We have none."
 
-### Off the clock
+So I made 3,000 of them. **[Animal Detector](https://github.com/ojasjog/animal-detector)** generates photorealistic foxes, leopards and sheep with Stable Diffusion, cuts them out with RemBG, then trains YOLOv8s on animals that never existed and scores it against real labelled data.
 
-I play keys for the VIT Music Club, arranging parts for 10+ member bands. Silver medal, Quebec International Music Competition 2024. Secretary at Toastmasters VIT Vellore.
+*(Nemotron and Animal Detector were my work at Daten & Wissen.)*
+
+---
+
+### Other things I've built
+
+- **[Communique](https://github.com/ojasjog/communique_)**: live translation into 10+ languages at once. Our team of 4 made the top 5 of 150+ teams at DevJams 2025.
+- **[Everyday](https://github.com/ojasjog/everyday)**: a social feed that tells you to stop. No likes, no followers, no numbers: 20 posts, then *"that's enough for today."* ([live](https://everyday-eta.vercel.app))
+- **[CipherChat](https://github.com/ojasjog/cipherchat_project)**: encrypted peer-to-peer chat on the blockchain, which I pitched solo at an international DoraHacks competition.
+- **[Surv-Guard](https://github.com/ojasjog/surv-guard)**: a self-hosted camera watchlist you can ask questions about your own footage.
+- **[Watchdawg](https://github.com/ojasjog/watchdawg)**: catches port scans on a Windows machine and explains every alert in plain words.
+- Just for fun: **[TokenFlow](https://github.com/ojasjog/tokenflow)**, my own interpreter and compiler written from scratch, and **[Embedded Agri](https://github.com/ojasjog/embedded_agri)**, smart irrigation running on a microcontroller.
+
+I mostly write **Python, Java and JavaScript**, and I reach for whatever the problem needs.
+
+---
+
+### When I'm not coding
+
+I'm at a keyboard of the other kind: arranging parts for 10+ member bands at the VIT Music Club. I also won a silver medal at the Quebec International Music Competition. And every week I keep Toastmasters VIT Vellore running as its secretary.
+
+**Got a problem worth fixing?** → ojasmjog@gmail.com · [LinkedIn](https://www.linkedin.com/in/ojasjog/)
