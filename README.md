@@ -1,44 +1,32 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=500&lines=Hi+there%2C+I'm+Ojas!;Aspiring+Computer+Scientist;Systems+%2B+AI+Solutions+Developer;Veteran+Pianist;Welcome+to+my+GitHub!" alt="Typing SVG" />
-</p>
+## Hi, I'm Ojas
 
-### 🚀 About Me
--  Computer Science Engineering undergraduate student at VIT Vellore (Class of 2029).
--  Working at the intersection of core systems programming, language design, and machine learning architectures.
--  Secretary for Toastmasters VIT Vellore and Junior Core Member at IEEE Computer Society.
--  Multi-instrumentalist and session keyboardist performing with the VIT Music Club.
--  Focused on engineering clean, scalable systems and optimizing deep learning inference at the edge.
+I pick a real problem and build the fix, end to end.
+
+Second-year Computer Science student at VIT Vellore. Open to software engineering internships: **ojasmjog@gmail.com** · [LinkedIn](https://www.linkedin.com/in/ojasjog/)
 
 ---
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/c-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/intellij-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ" />
-  <img src="https://img.shields.io/badge/vscode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VSCode" />
-</p>
+### Problem → fix
 
----
+| | Problem | Fix |
+|---|---|---|
+| 🔴 **[SeatSure](https://github.com/ojasjog/SeatSure)** · [live demo](https://seatsure.vercel.app) | 30,000+ VIT students fighting one course registration rush | Clash-free timetables, live seat counts, a turn-based registration round, Add & Drop queues and verified course reviews. JavaScript, team of 2; I built the database and co-designed its schema. |
+| 🔵 **[Nemotron](https://github.com/ojasjog/nemotron)** | Finding one moment inside a long video | Ask the video a question and get an answer that cites the exact moment; click the citation and the player jumps there. Scene-cut splitting, Nemotron VL captions, FAISS search. Built at Daten & Wissen. |
+| 🟢 **[Animal Detector](https://github.com/ojasjog/animal-detector)** | No photos of the animals to train a detector on | 3,000 photorealistic synthetic images (Stable Diffusion + RemBG), YOLOv8s trained on them, scored on mAP, precision and recall. Built at Daten & Wissen. |
 
-### 💻 Featured Projects
+### More work
 
-#### 🌐 [CommUnique](https://github.com/ojasjog/communique_)
-A high-concurrency real-time translation tool capable of processing over 10 languages simultaneously with near-zero latency. 
-- **Tech Stack:** Python, Flask, Socket.IO, GroqAPI, deep-translator, HTML.
-- **Focus:** Leveraged Natural Language Processing (NLP) models to parse complex semantic nuances during high-pressure live transitions.
+- **[Communique](https://github.com/ojasjog/communique_)**: live translation across 10+ languages at once. Finalist, top 5 of 150+ teams at DevJams 2025.
+- **[CipherChat](https://github.com/ojasjog/cipherchat_project)**: peer-to-peer encrypted messaging on the blockchain, pitched solo at a DoraHacks competition.
+- **[Everyday](https://github.com/ojasjog/everyday)**: a quiet social feed with no likes, followers or numbers. [Live](https://everyday-eta.vercel.app)
+- **[Surv-Guard](https://github.com/ojasjog/surv-guard)**: a self-hosted surveillance watchlist that verifies alerts and answers questions about footage.
+- **[Watchdawg](https://github.com/ojasjog/watchdawg)**: watches a Windows machine for port scans and explains every alert in plain words.
+- Side projects: [TokenFlow](https://github.com/ojasjog/tokenflow) (an interpreter and compiler from scratch), [Embedded Agri](https://github.com/ojasjog/embedded_agri) (smart irrigation on a microcontroller).
 
-#### ⚙️ [TokenFlow](https://github.com/ojasjog/tokenflow)
-A custom object-oriented language interpreter and compiler built entirely from scratch.
-- **Tech Stack:** Java.
-- **Focus:** Developed lexical analysis structures, parsing algorithms, and Abstract Syntax Trees (AST), integrating Recurrent Neural Networks (RNNs) for predictive coding implementation.
+### Tools I use
 
----
+Python · Java · JavaScript · C++ · C · Flask · Socket.IO · YOLOv8 · FAISS · Git
 
-### 📊 My GitHub Stats
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ojasjog&theme=tokyonight" alt="Ojas's GitHub Stats" height="180" />
-</p>
+### Off the clock
+
+I play keys for the VIT Music Club, arranging parts for 10+ member bands. Silver medal, Quebec International Music Competition 2024. Secretary at Toastmasters VIT Vellore.
